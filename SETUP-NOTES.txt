@@ -1,0 +1,1 @@
+Run `python manage.py migrate` once before starting the server. Optional AI dependencies are deliberately not installed by default; configure a local image model as described in README.md.
