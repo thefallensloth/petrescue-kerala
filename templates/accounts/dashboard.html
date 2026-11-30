@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Dashboard</h2>
+<div class="row g-3 mt-2">
+  <div class="col-md-4"><div class="card"><div class="card-body"><h5>Report a Rescue</h5><a href="{% url 'create_rescue' %}" class="btn btn-success">Create Report</a></div></div></div>
+  <div class="col-md-4"><div class="card"><div class="card-body"><h5>My Reports</h5><a href="{% url 'rescue_list' %}" class="btn btn-primary">View Reports</a></div></div></div>
+  <div class="col-md-4"><div class="card"><div class="card-body"><h5>Administration</h5><a href="/admin/" class="btn btn-dark">Open Admin</a></div></div></div>
+</div>
+{% endblock %}

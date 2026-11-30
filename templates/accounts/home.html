@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="p-5 mb-4 bg-white rounded-3 shadow-sm">
+  <h1>PetRescue Kerala</h1>
+  <p class="lead">Report injured or abandoned animals and help connect them with rescuers and veterinary services.</p>
+  {% if user.is_authenticated %}<a href="{% url 'create_rescue' %}" class="btn btn-success">Report an Animal</a>
+  {% else %}<a href="{% url 'register' %}" class="btn btn-success">Register</a>{% endif %}
+</div>
+{% endblock %}
