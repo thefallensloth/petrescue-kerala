@@ -1,0 +1,10 @@
+{
+  "name": "petrescue-kerala",
+  "version": "1.0.0",
+  "description": "PetRescue Kerala - An AI-Assisted Animal Rescue and Welfare Management Platform",
+  "type": "module",
+  "scripts": {
+    "start": "bun run src/server.js",
+    "seed": "bun run src/seed.js"
+  }
+}

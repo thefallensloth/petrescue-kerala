@@ -1,0 +1,12 @@
+# local database
+petrescue.sqlite
+petrescue.sqlite-wal
+petrescue.sqlite-shm
+
+# user uploads
+uploads/*
+
+# tool / workspace files
+.cloud-attachments/
+.freebuff/
+node_modules/
