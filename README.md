@@ -18,11 +18,16 @@ Student: Jovino Jose (Reg. 12412750, BCA-A). Guide: Snehamol Selvaraj.
 
 The platform gives rescue and welfare information only. It does not replace professional veterinary advice.
 
+## Live site
+
+https://petrescue-kerala-nhvkpb.freebuff.site
+
 ## Tech stack
 
-- Runtime and server: Bun with `bun:sqlite` (SQLite database)
+- Local build: Bun with `bun:sqlite` (SQLite database), one process, photos saved in `uploads/`
+- Hosted copy: Cloudflare Workers with D1 (SQL database) and R2 (photo storage), in `worker/`
 - Frontend: server-rendered HTML, Bootstrap 5.3.3, Leaflet 1.9.4 (loaded from CDN)
-- AI: rule-based helpers in `src/ai.js`
+- AI: rule-based helpers in `src/ai.js` (hosted copy: `worker/ai.js`)
 
 The original synopsis proposed Django. This build uses Bun instead because Python is not installed on the build machine. The data model and routes match the synopsis.
 
@@ -56,3 +61,7 @@ The database is created and filled with demo data on first start. To reset the d
 - `src/seed.js` — demo data
 - `src/ui.js` — shared HTML layout and helpers
 - `public/style.css` — theme styles
+- `worker/` — same app for Cloudflare Workers (D1 + R2), used by the live site
+- `freebuff-site.json` — deploy manifest for the hosted copy
+
+To rebuild the hosted copy: `bun run build:worker` (output goes to `dist/worker.js`).

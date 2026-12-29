@@ -6,6 +6,9 @@ petrescue.sqlite-shm
 # user uploads
 uploads/*
 
+# build output for the hosted (Cloudflare Workers) copy
+dist/
+
 # tool / workspace files
 .cloud-attachments/
 .freebuff/

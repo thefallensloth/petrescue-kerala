@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "start": "bun run src/server.js",
-    "seed": "bun run src/seed.js"
+    "seed": "bun run src/seed.js",
+    "build:worker": "bun build worker/index.js --outfile dist/worker.js --format esm --target browser"
   }
 }
